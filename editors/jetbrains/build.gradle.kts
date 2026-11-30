@@ -37,7 +37,7 @@ intellijPlatform {
     pluginVerification {
         ides {
             current()
-            create(IntelliJPlatformType.IntellijIdea, "2026.3")
+            create(IntelliJPlatformType.IntellijIdea, "2026.3.0.1")
         }
     }
     buildSearchableOptions = false
